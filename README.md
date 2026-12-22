@@ -5,7 +5,7 @@ Data Analyst | AI & Data Science student from Nashik
 Python • SQL • Power BI • Excel • Pandas • NumPy • AI/ML
 
 ## Resume
-📄 [Download my resume](https://github.com/vaibhavchavan1912/Resume/blob/main/vaibhav%20resume2.pdf)
+📄 [Download My Resume](vaibhav%20resume%202.pdf)
 
 ## Contact
 Email: chavanvaibhav9763@gmail.com
